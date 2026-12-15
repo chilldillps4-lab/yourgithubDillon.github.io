@@ -1,6 +1,7 @@
 <div align="center">
 
-<img width="260" alt="Dillon Moore Avatar" src="https://github.com/user-attachments/assets/563741a0-533b-4706-99aa-c182354634d9" />
+<img width="400" height="400" alt="unnamed (2)" src="https://github.com/user-attachments/assets/11ddcc59-0353-4d0a-9cd1-2e8659dff611" />
+
 
 # ⚡ DILLON MOORE ⚡
 **Tech-savvy problem solver by day, dedicated community champion by night. Armed with strong leadership, sharp communication skills, and a passion for emerging technology, I’m on a mission to mentor the next generation, uplift my community, and bring bold ideas to life through the creative arts. Ready to join a dynamic team and level up**
