@@ -1,76 +1,105 @@
+<div align="center">
 
-<img width="549" height="603" alt="awesome sauce" src="https://github.com/user-attachments/assets/563741a0-533b-4706-99aa-c182354634d9" />
+<img width="260" alt="Dillon Moore Avatar" src="https://github.com/user-attachments/assets/563741a0-533b-4706-99aa-c182354634d9" />
 
+# ⚡ DILLON MOORE ⚡
+**Tech-savvy problem solver by day, dedicated community champion by night. Armed with strong leadership, sharp communication skills, and a passion for emerging technology, I’m on a mission to mentor the next generation, uplift my community, and bring bold ideas to life through the creative arts. Ready to join a dynamic team and level up**
 
-## DILLON MOORE
+[![Phone](https://img.shields.io/badge/757--386--6177-E62429?style=for-the-badge&logo=phone&logoColor=white)](tel:7573866177)
+[![Email](https://img.shields.io/badge/demoore814%40students.ecsu.edu-0066CC?style=for-the-badge&logo=gmail&logoColor=white)](mailto:demoore814@students.ecsu.edu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dillon-moore-46b411386)
+[![Portfolio](https://img.shields.io/badge/chilldillps4--lab.github.io-FFCC00?style=for-the-badge&logo=github&logoColor=black)](https://chilldillps4-lab.github.io)
 
-## 📞 (757) 386-6177 • 📧 demoore814@students.ecsu.edu
+</div>
 
-### PROFILE
-Motivated and service-minded student seeking entry-level opportunities to develop professionally while contributing strong leadership, technical expertise, and communication skills. Passionate about youth mentorship, emerging technology, community service, and creative arts.
+---
 
-### Education
-Grassfield High School, Chesapeake, VA
- Anticipated Graduation: June 2024
-Dual Enrollment, Tidewater Community College (TCC)
+## 💥 ORIGIN STORY (PROFILE)
+> *"Tech-savvy problem solver by day, dedicated community champion by night."*
 
-### WORK EXPERIENCE
-Grow Your Work Base — IT Assistant / Camp Counselor / Maintenance Leader
-Chesapeake, VA | July – August 2022
-Repaired and maintained computers and smart boards; labeled and tracked equipment using barcode systems.
-Distributed, inspected, and certified computers for functionality, ensuring all devices were fully operational.
-Led maintenance responsibilities for Christian summer camp facilities, including cleaning, organizing materials, and performing minor repairs.
-Supervised children during outdoor activities, team sports, and daily cabin routines.
-Taught Bible lessons, shared faith-based messages, and supported youth through positive mentorship and community-building guidance.
-Dance Theatre of Coastal Virginia — Support Staff
-Norfolk, VA | Seasonal
-Provided backstage assistance for rehearsals and performances.
-Supported set changes, costume coordination, and event preparations.
-Helped maintain clean, organized studio and performance spaces.
-Art Museum Volunteer
-Chesapeake, VA | Volunteer
-Assisted public art programming and visitor engagement.
-Prepared exhibit spaces and facilitated creative activities for children.
-Helped maintain respectful interaction between visitors and museum exhibits.
+Armed with strong leadership, sharp communication skills, and a passion for emerging technology, I’m on a mission to mentor the next generation, uplift my community, and bring bold ideas to life through the creative arts. Ready to join a dynamic team and level up.
 
-### CERTIFICATIONS and SKILLS
-Microsoft Word Certification
-W!se Financial Literacy Certification
-IT Setup & Troubleshooting (Computers, Smartboards)
-Robotics Design & Engineering
-Technical Writing & Reporting
-Public Speaking & Youth Leadership
-Team Collaboration & Mentorship
-Basic Linux, Bash, Git, and Terminal Operations
+---
 
-### ACTIVITIES and AWARDS
-Vice President, Black Engineers Club
-DECA – Business & Marketing Member
-Student Physicians Program
-IT Student, Grow Your Own Work Base Program
-Lacrosse Team Member
-Y-Street Health Advocacy Member
-Christian Summer Camp Counselor
-Robotics Club Competitor
-Camera Operator, Deep Creek New Life Church
-Event Organizer, Black History Month Committee
-Volunteer, Bingo Ring Community Events
+## 🎓 TRAINING GROUNDS (EDUCATION)
+* **Grassfield High School** — Chesapeake, VA *(Anticipated Graduation: June 2024)*
+* **Tidewater Community College (TCC)** — Dual Enrollment
 
-### PROFESSIONAL DEVELOPMENT and TECHNICAL TRAINING <img width="50" height="60" alt="Gemini_Generated_Image_ajaq6hajaq6hajaq" src="https://github.com/user-attachments/assets/a883143c-b091-4de4-87af-0489277c1adb" />
+---
 
-Completed Terminal, Bash & VIM Essentials training (Amigoscode).
-Completed Git & GitHub Fundamentals course used for project collaboration and hackathons.
-Completed CANVA Design Skills for Students certification for professional-grade visual and presentation design.
-Set up professional Slack profile with introduction and onboarding training.
-Completed Bandit Report and Command Cheat Sheet assignment covering Linux navigation and cybersecurity basics.
-Created and established a LinkedIn professional profile, including connection to Science Gateways (SGCI/SGX3).
-Completed Spring Boot for Beginners course for understanding Java-based backend development.
-Wrote a full 2-page review of the Resource Providers of Science Gateways webinar.
-Watched and analyzed the SGX3 webinar “Turn Your Data Portal into a Science Gateway With Globus Compute” and produced a 2-page summary with questions and quotes.
-Created a GitHub Portfolio Page showcasing résumé, professional photo, personal statement, and social media links.
+## 🦸 FIELD MISSIONS (WORK EXPERIENCE)
 
-### Links
+### 🛠️ Grow Your Work Base — *IT Assistant / Camp Counselor / Maintenance Leader*
+**Chesapeake, VA** | *July – August 2022*
+* Repaired and maintained computers and smart boards; labeled and tracked equipment using barcode systems.
+* Distributed, inspected, and certified computers for functionality, ensuring all devices were 100% operational.
+* Led facility maintenance for Christian summer camp operations, including organization, cleaning, and minor repairs.
+* Supervised youth during outdoor activities, team sports, and daily cabin routines.
+* Taught Bible lessons, shared faith-based messages, and supported youth through positive mentorship and community-building guidance.
 
-www.linkedin.com/in/dillon-moore-46b411386 
+### 🎭 Dance Theatre of Coastal Virginia — *Support Staff*
+**Norfolk, VA** | *Seasonal*
+* Provided backstage logistics and assistance for live rehearsals and performances.
+* Coordinated set changes, costume management, and stage preparations.
+* Maintained clean, organized studio and performance environments.
 
+### 🎨 Art Museum Volunteer
+**Chesapeake, VA** | *Volunteer*
+* Assisted public art programming and enhanced visitor engagement.
+* Prepared exhibit spaces and facilitated hands-on creative activities for children.
+* Ensured respectful, safe interaction between visitors and museum exhibits.
 
+---
+
+## ⚡ SUPERPOWERS & CERTIFICATIONS
+
+| 🛡️ Technical Arsenal | 🤝 Leadership & Creative Skills |
+| :--- | :--- |
+| **IT Setup & Troubleshooting** (Computers, Smartboards) | **Public Speaking & Youth Leadership** |
+| **Linux, Bash, Git & Terminal Operations** | **Team Collaboration & Mentorship** |
+| **Robotics Design & Engineering** | **Technical Writing & Reporting** |
+| **Microsoft Word Certified** | **W!se Financial Literacy Certified** |
+
+---
+
+## 🏆 ALLIANCES & ACHIEVEMENTS (ACTIVITIES & AWARDS)
+* **Vice President**, Black Engineers Club
+* **IT Student**, Grow Your Own Work Base Program
+* **Member**, Student Physicians Program
+* **Member**, DECA – Business & Marketing
+* **Competitor**, Robotics Club
+* **Team Member**, Lacrosse Team
+* **Advocate**, Y-Street Health Advocacy
+* **Counselor**, Christian Summer Camp
+* **Camera Operator**, Deep Creek New Life Church
+* **Event Organizer**, Black History Month Committee
+* **Volunteer**, Bingo Ring Community Events
+
+---
+
+## 🚀 POWER-UPS & TECHNICAL TRAINING <img width="38" alt="Badge" src="https://github.com/user-attachments/assets/a883143c-b091-4de4-87af-0489277c1adb" />
+
+<details open>
+<summary><b>Click to view completed training modules & certifications</b></summary>
+<br>
+
+* **Command Line & Dev Tools:** Completed *Terminal, Bash & VIM Essentials* (Amigoscode) and *Git & GitHub Fundamentals* for project collaboration and hackathons.
+* **Cybersecurity:** Completed the *Bandit Report and Command Cheat Sheet* assignment covering Linux navigation and cybersecurity basics.
+* **Backend Development:** Completed *Spring Boot for Beginners* for Java-based backend architecture.
+* **Science Gateways (SGCI/SGX3):**
+  * Produced a 2-page technical review of the *Resource Providers of Science Gateways* webinar.
+  * Analyzed the SGX3 webinar *"Turn Your Data Portal into a Science Gateway With Globus Compute"* into a 2-page executive summary with quotes and analysis.
+* **Design & Digital Presence:**
+  * Earned *CANVA Design Skills for Students* certification for visual and presentation design.
+  * Built a personal GitHub Portfolio (`chilldillps4-lab.github.io`), established a LinkedIn network, and completed Slack onboarding workflows.
+
+</details>
+
+---
+
+<div align="center">
+
+### 🔗 CONNECT WITH ME
+**[🌐 Portfolio: chilldillps4-lab.github.io](https://chilldillps4-lab.github.io)** • **[💼 LinkedIn Profile](https://www.linkedin.com/in/dillon-moore-46b411386)**
+
+</div>
